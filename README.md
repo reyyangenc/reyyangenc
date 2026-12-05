@@ -23,4 +23,4 @@
 
 ## 📫 İletişim
 
-[LinkedIn](https://www.linkedin.com/in/reyyan-genç-317192293) · [e-posta] (rreyyangencc@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/reyyan-genç-317192293) ·  [rreyyangencc@gmail.com](mailto:rreyyangencc@gmail.com)
