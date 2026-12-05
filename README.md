@@ -15,11 +15,11 @@
 
 ## 🛠️ Teknolojiler
 
-**Diller:** Python · Java · C · C++ · Dart · JavaScript · SQL · Rust
-**Mobil ve Web:** Flutter · React · HTML/CSS 
-**Veritabanı:** Firebase Firestore · SQLite · Microsoft SQL Server · Supabase
-**Yapay Zekâ ve Görüntü İşleme:** TensorFlow / Keras · OpenCV
-**Donanım ve Diğer:** Arduino · Git
+**Diller:** Python · Java · C · C++ · Dart · JavaScript · SQL · Rust  
+**Mobil ve Web:** Flutter · React · HTML/CSS   
+**Veritabanı:** Firebase Firestore · SQLite · Microsoft SQL Server · Supabase  
+**Yapay Zekâ ve Görüntü İşleme:** TensorFlow / Keras · OpenCV  
+**Donanım ve Diğer:** Arduino · Git  
 
 ## 📫 İletişim
 
